@@ -11,7 +11,7 @@ Missão, Visão e Valores
 -------
  * Temos como missão contribuir para a acessibilidade, disseminação de conhecimento e reconhecimento;
  * Produzir conteúdo de qualidade para criar uma comunidade mais produtiva, unida e sustentável;
- * 
+ * União, contribuição à comunidade, aperfeiçoamento, aprendizado, respeito.
 
 
 Resumo
