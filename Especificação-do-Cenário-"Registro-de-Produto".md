@@ -5,7 +5,7 @@ Caso de Registra Produto - Visão Tutor
 | Nome | Registra Produto |
 | Atores | Tutor (Principal) |
 | Sumário | Permitir que o Tutor registre um produto para vender na plataforma |
-| Complexidade |  |
+| Complexidade | Alta |
 | Pré-condições | O tutor deve estar logado na plataforma |
 | Pós-condições | O produto é registrado no sistema e fica disponível para que usuários pesquisem e o comprem |
 | Pontos de Inclusão | Não há |
