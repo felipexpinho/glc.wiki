@@ -20,4 +20,10 @@
 | - | - |
 |  1. Usuário informa qual produto <br/> quer comprar após a reserva|  2. A plataforma verifica se o Usuário já foi cadastrado no sistema <br/> 3. A plataforma verifica a disponibilidade de tal produto|
 |  4. Usuário confirma escolha e pagamento do produto |  5. A plataforma verifica se o pagamento <br/> 6. A Plataforma entra em contato com o Tutor confirmando o pagamento e realização comunicação entre Usuário e Tutor|
+
+*** 
+
 ## **`Fluxo Alternativos`**
+| Ações do Ator  |  Ações do Sistema  |
+| - | - |
+|  1. Usuário informa qual produto <br/> quer comprar após a reserva|  2. A plataforma verifica se o Usuário já foi cadastrado no sistema <br/> 3. A plataforma verifica a disponibilidade de tal produto|
